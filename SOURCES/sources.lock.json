@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sscg-3.0.8.tar.gz",
+      "gost12": "1015345066897dd9a19696e7ad23326193783ef2602004840e2f2c23eec1cd12",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sscg-3.0.8.tar.gz",
+      "remote_url": "https://github.com/sgallagher/sscg/archive/refs/tags/sscg-3.0.8.tar.gz",
+      "sha256": "6f089c886f9e6772955a962fe2c534812c96509948bfbb930f1cf7c758e3c287",
+      "size": 61167,
+      "token": "https://github.com/sgallagher/sscg/archive/refs/tags/sscg-3.0.8.tar.gz",
+      "wanted": "sscg-3.0.8.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "sscg",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.0.8-1",
+    "name": "sscg",
+    "release": "1",
+    "version": "3.0.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "sscg.spec",
+    "gost12": "3a176d06d0d3836bac90a494fd97333f6e48083a4d8804db0b6ef9e6f7492d0e",
+    "preprocessed_sha256": "5e49ad594f8f69c84e2745ef4a7ce1f2247140952b9409c48bd6b52c7ce99dcb",
+    "sha256": "223d0fb0a09477c60a979956ac43f7c99d44ff2fcad773f41c00737ece12e2fa"
+  }
+}

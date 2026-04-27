@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sgallagher/sscg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later WITH cryptsetup-OpenSSL-exception"
+          }
+        }
+      ],
+      "name": "sscg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sscg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "223d0fb0a09477c60a979956ac43f7c99d44ff2fcad773f41c00737ece12e2fa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9035fd9ffa4ba9056d10c364c34968631c0ea60072a5d707914cea676d72b826"
+        }
+      ],
+      "purl": "pkg:rpm/sscg@3.0.8-1",
+      "type": "library",
+      "version": "3.0.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f089c886f9e6772955a962fe2c534812c96509948bfbb930f1cf7c758e3c287"
+        }
+      ],
+      "name": "sscg-3.0.8.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/sgallagher/sscg/archive/refs/tags/sscg-3.0.8.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sscg-3.0.8.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/sgallagher/sscg"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later WITH cryptsetup-OpenSSL-exception"
+          }
+        }
+      ],
+      "name": "sscg",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sscg"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.0.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "223d0fb0a09477c60a979956ac43f7c99d44ff2fcad773f41c00737ece12e2fa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9035fd9ffa4ba9056d10c364c34968631c0ea60072a5d707914cea676d72b826"
+        }
+      ],
+      "purl": "pkg:rpm/sscg@3.0.8-1",
+      "type": "library",
+      "version": "3.0.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
